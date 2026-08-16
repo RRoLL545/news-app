@@ -1,0 +1,15 @@
+# Зависимости (игнорируем в обеих папках)
+node_modules/
+dist/
+build/
+
+# Переменные окружения
+.env
+.env.local
+.env.development.local
+
+# Логи и системные файлы
+npm-debug.log*
+.DS_Store
+.idea/
+.vscode/
